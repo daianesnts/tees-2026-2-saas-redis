@@ -1,0 +1,21 @@
+meta {
+  name: Alerta Empresa B
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8000/api/alerts
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "empresa": "B",
+    "servico": "Checkout",
+    "nivel": "aviso",
+    "mensagem": "Latência alta no pagamento"
+  }
+}
+
